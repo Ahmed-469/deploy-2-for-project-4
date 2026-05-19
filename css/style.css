@@ -1,0 +1,21 @@
+body {
+  background-color: palevioletred;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  height: 60vh;
+  margin: 0;
+}
+
+.answers-grid {
+  margin-top: 20px;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+button {
+    padding: 20px 60px;
+    font-size: 20px;
+
+}
